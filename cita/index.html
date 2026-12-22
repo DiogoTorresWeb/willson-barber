@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pedir cita en Willson</title>
+<meta name="description" content="Elige qué te haces, el día y la hora.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15100c">
+<meta property="og:title" content="Pide tu cita en Willson"><meta property="og:description" content="Elige qué te haces, el día y la hora."><meta property="og:image" content="https://diogotorresweb.github.io/willson-barber/img/portada.jpg"><meta property="og:url" content="https://diogotorresweb.github.io/willson-barber/cita/">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--k:#15100c;--k2:#221a14;--l:#46382c;--c:#f4eadc;--m:#c9b8a3;--b:#d3a467;--r:#c4262e}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--k);color:var(--c);font:400 18px/1.4 "Familjen Grotesk",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
+button,input{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.top{position:relative;height:210px;overflow:hidden}.top img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}.top::after{content:"";position:absolute;inset:0;background:linear-gradient(#15100c66,#15100c00 40%,#15100c)}
+.top div{position:absolute;z-index:1;left:20px;right:20px;bottom:14px}h1{font-size:36px;line-height:1.02;letter-spacing:-.03em;font-weight:600;margin:0}.top p{margin:6px 0 0;color:#e6d8c4}
+main{max-width:560px;margin:0 auto;padding:10px 20px 150px}section{padding-top:26px}h2{font-size:23px;font-weight:600;letter-spacing:-.02em;margin:0 0 12px}
+.o{display:grid;gap:8px}.o button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:60px;padding:10px 18px;border-radius:16px;border:1.5px solid var(--l);background:var(--k2);text-align:left;font-weight:600;font-size:20px;transition:transform .15s,background .2s}.o span{font-weight:400;font-size:17px;color:var(--m)}.o button:active{transform:scale(.98)}[aria-pressed=true]{background:var(--c)!important;border-color:var(--c)!important;color:#1b1511!important}[aria-pressed=true] span,[aria-pressed=true] small{color:#5b4a3b!important}
+.o .x{border-style:dashed;background:none}
+.dy{display:flex;gap:8px;overflow-x:auto;margin:0 -20px;padding:3px 20px;scrollbar-width:none}.dy button{flex:1 0 66px;min-height:68px;border-radius:16px;border:1.5px solid var(--l);background:var(--k2);font-weight:600;padding:4px}.dy small{display:block;font-weight:400;color:var(--m);font-size:15px}
+.hr{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px;margin-top:12px}.hr button{min-height:52px;border-radius:14px;border:1.5px solid var(--l);background:none;font-weight:600;font-variant-numeric:tabular-nums}.hr p{grid-column:1/-1;margin:8px 0 0;color:var(--m);font-size:16px}
+.f{display:grid;gap:10px}input{width:100%;min-height:58px;border-radius:16px;border:1.5px solid var(--l);background:var(--k2);padding:0 18px;font-size:19px}input::placeholder{color:#a8967f}.er{color:#ff9d9f;font-weight:600;margin:0}.er:empty{display:none}
+.bar{position:fixed;z-index:2;left:0;right:0;bottom:0;background:#0f0b08f5;border-top:1px solid var(--l);padding:12px 20px calc(12px + env(safe-area-inset-bottom))}.bar>div{max-width:520px;margin:auto;display:grid;grid-template-columns:1fr auto;gap:14px;align-items:center}.bar p{margin:0;font-size:16px;line-height:1.25;color:var(--m)}.bar b{display:block;color:var(--c);font-size:19px;font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 26px;border:0;border-radius:99px;background:var(--r);color:#fff;font-weight:600;font-size:19px;text-decoration:none}
+.tk{background:var(--c);color:#1b1511;border-radius:24px;padding:26px 22px;text-align:center;margin-top:22px;animation:in .6s cubic-bezier(.16,1,.3,1)}@keyframes in{from{transform:translateY(30px) scale(.96)}}.tk b{display:block;font-size:76px;line-height:1;font-weight:600;letter-spacing:-.05em;margin:6px 0}.tk span{display:block;font-size:19px}
+.tm{list-style:none;margin:26px 0;padding:0 0 0 24px;position:relative}.tm::before{content:"";position:absolute;left:6px;top:12px;bottom:32px;width:2px;background:var(--b)}.tm li{position:relative;padding:6px 0;color:var(--m)}.tm li::before{content:"";position:absolute;left:-24px;top:13px;width:14px;height:14px;border-radius:50%;background:var(--b)}.tm b{display:block;color:var(--c);font-weight:600}
+.ac{display:grid;gap:10px}.ac .g{min-height:54px;border-radius:99px;border:1.5px solid var(--l);background:none;font-weight:600;display:flex;align-items:center;justify-content:center;color:var(--c);text-decoration:none}.ac div{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.in .top{height:236px}.in main{padding-bottom:130px}
+@media(min-width:900px){body:not(.in) .top{position:fixed;inset:0 58% 0 0;height:auto}body:not(.in) .top::after{background:linear-gradient(90deg,#15100c00 60%,#15100c),linear-gradient(#15100c00 50%,#15100ccc)}body:not(.in) .top div{left:5vw;bottom:7vh}body:not(.in) h1{font-size:64px}body:not(.in) main{margin:0 0 0 45%;padding-top:5vh;max-width:600px}body:not(.in) .bar{left:42%}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><img src="../img/corte.jpg" alt=""><div><h1 id="t">Pide tu cita</h1><p>Willson Barber Shop, Xeraco</p></div></header>
+<main id="m"></main>
+<div class="bar" id="bar"></div>
+<script>
+const $=i=>document.getElementById(i),SHOP='34642142763',esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+if(new URLSearchParams(location.search).has('m'))document.body.classList.add('in');
+const ALL=['10:00','10:30','11:00','11:30','12:00','12:30','13:00','13:30','16:30','17:00','17:30','18:00','18:30','19:00','19:30'];
+const D=[];{const d=new Date();d.setHours(12,0,0,0);while(D.length<5){d.setDate(d.getDate()+1);if(d.getDay()&&!['12-25','1-1','1-6'].includes((d.getMonth()+1)+'-'+d.getDate()))D.push(new Date(d))}}
+const SV=[['Corte y barba',15],['Barba',8],['Corte',0]],BR=['El primero libre','Barbero 1','Barbero 2'];
+const long=i=>D[i].toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'}),short=i=>D[i].toLocaleDateString('es-ES',{weekday:'short',day:'numeric'});
+const CL=[['Vicent',14,0],['Paco',22,1],['Marc',6,0],['Iván',9,2],['Salva',17,0],['Toni',4,1],['Rubén',11,0],['Hugo',3,2],['Andrés',19,0],['Pepe',31,1],['Joan',7,0],['Quique',12,1],['Dani',5,0],['Óscar',16,2],['Sergi',8,0],['Nando',21,1],['Álex',2,2],['Ximo',27,1]];
+const seed=()=>{const o=[];let r=9;const R=()=>(r=(r*16807)%2147483647)/2147483647;R();D.forEach((_,d)=>[1,2].forEach(b=>ALL.forEach(h=>{const x=R();if(x<.52-d*.06){let k=o.length*3%10,t=0;while(t++<CL.length&&o.some(a=>a.d===d&&a.n===CL[k][0]))k=(k+1)%CL.length;const c=CL[k];o.push({id:'a'+o.length,d,b,h,n:c[0],s:c[2],ce:0,st:''})}})));return o};
+const taken=seed(),iso=i=>D[i].toLocaleDateString('sv');
+const at=(d,b,h)=>taken.some(a=>a.d===d&&a.b===b&&a.h===h),free=(d,b)=>ALL.filter(h=>b?!at(d,b,h):!at(d,1,h)||!at(d,2,h));
+const next=b=>{for(let d=0;d<D.length;d++){const h=free(d,b)[0];if(h)return{d,h}}};
+let S={s:0,ce:false,b:0,d:0,h:null,n:'',t:'',e:'',ok:null,ed:false};
+try{const c=JSON.parse(localStorage.getItem('willson-cita'));const d=c&&D.findIndex((_,i)=>iso(i)===c.day);if(c&&d>=0)S={...S,...c,d,ok:true}}catch(e){}
+const what=()=>S.ce?(S.s?SV[S.s][0]+' y cejas':'Corte, barba y cejas'):SV[S.s][0],cost=()=>SV[S.s][1]?SV[S.s][1]+(S.ce?1:0)+' €':'';
+const tell=()=>{try{S.ok?localStorage.setItem('willson-cita',JSON.stringify({s:S.s,ce:S.ce,b:S.b,h:S.h,n:S.n,t:S.t,day:iso(S.d)})):localStorage.removeItem('willson-cita')}catch(e){}if(parent!==window)parent.postMessage({willson:S.ok?{s:S.s,ce:S.ce?1:0,b:S.b,d:S.d,h:S.h,n:S.n}:null},'*')};
+const cal=()=>{const[h,m]=S.h.split(':').map(Number),a=new Date(D[S.d]);a.setHours(h,m,0,0);const z=x=>x.getFullYear()+String(x.getMonth()+1).padStart(2,'0')+String(x.getDate()).padStart(2,'0')+'T'+String(x.getHours()).padStart(2,'0')+String(x.getMinutes()).padStart(2,'0')+'00';return 'https://calendar.google.com/calendar/render?action=TEMPLATE&ctz=Europe/Madrid&text='+encodeURIComponent('Willson, '+what().toLowerCase())+'&dates='+z(a)+'/'+z(new Date(+a+18e5))+'&location='+encodeURIComponent('Carrer la Safor 30, Xeraco')};
+const wa=()=>'https://wa.me/'+SHOP+'?text='+encodeURIComponent(`Hola, soy ${S.n}. He pedido cita para ${what().toLowerCase()} el ${long(S.d)} a las ${S.h} con ${BR[S.b]}. (Prueba de la demo de Diogo)`);
+const draw=()=>{const y=document.querySelector('.dy')?.scrollLeft||0;$('bar').hidden=!!S.ok;$('t').textContent=S.ok?'Tu cita':S.ed?'Cambia tu cita':'Pide tu cita';
+if(S.ok){$('m').innerHTML=`<div class="tk"><span>${esc(S.n)}, te esperamos</span><b>${S.h}</b><span>${long(S.d)}</span><span>${what()} con ${BR[S.b]}${cost()?', '+cost():''}</span></div><ol class="tm"><li><b>Ahora</b>Te llega la cita al WhatsApp.</li><li><b>Un día antes</b>Te preguntamos si vienes.</li><li><b>Media hora antes</b>Te avisamos para que salgas.</li></ol><div class="ac"><a class="btn" href="${wa()}" target="_blank" rel="noopener">Verla en WhatsApp</a><a class="g" href="${cal()}" target="_blank" rel="noopener">Guardar en el calendario</a><div><button class="g" data-a="ed">Cambiarla</button><button class="g" data-a="del">${S.sure?'Sí, cancelar':'Cancelarla'}</button></div></div>`;return}
+const f=free(S.d,S.b);if(S.h&&!f.includes(S.h))S.h=null;
+$('m').innerHTML=`<section><h2>¿Qué te hacemos?</h2><div class="o">${SV.map((s,i)=>`<button data-a="s" data-v="${i}" aria-pressed="${i===S.s}">${s[0]}<span>${s[1]?s[1]+' €':''}</span></button>`).join('')}<button class="x" data-a="ce" aria-pressed="${S.ce}">${S.ce?'Con cejas':'Añadir cejas'}<span>+1 €</span></button></div></section>
+<section><h2>¿Con quién?</h2><div class="o">${BR.map((b,i)=>{const n=next(i);return `<button data-a="b" data-v="${i}" aria-pressed="${i===S.b}">${b}<span>${short(n.d)}, ${n.h}</span></button>`}).join('')}</div></section>
+<section><h2>¿Cuándo?</h2><div class="dy">${D.map((d,i)=>`<button data-a="d" data-v="${i}" aria-pressed="${i===S.d}">${d.toLocaleDateString('es-ES',{weekday:'short'})}<small>${d.getDate()} ${d.toLocaleDateString('es-ES',{month:'short'})}</small></button>`).join('')}</div><div class="hr">${f.map(h=>`<button data-a="h" data-v="${h}" aria-pressed="${h===S.h}">${h}</button>`).join('')||'<p>Ese día está completo.</p>'}</div></section>
+<section id="dt"><h2>¿A nombre de quién?</h2><div class="f"><input id="n" aria-label="Tu nombre" placeholder="Tu nombre" autocomplete="given-name" value="${esc(S.n)}"><input id="tel" aria-label="Tu móvil" placeholder="Tu móvil" inputmode="tel" autocomplete="tel" value="${esc(S.t)}"><p class="er" id="er" role="alert">${S.e}</p></div></section>`;
+bar();document.querySelector('.dy').scrollLeft=y};
+const bar=()=>$('bar').innerHTML=`<div><p><b>${S.h?short(S.d)+', '+S.h:'Elige una hora'}</b>${what()}${cost()?', '+cost():''}</p><button class="btn" data-a="go">${S.ed?'Cambiar':'Reservar'}</button></div>`;
+const go=q=>{const e=document.querySelector(q);if(e)scrollTo({top:e.getBoundingClientRect().top+scrollY-20,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'})};
+const A={s:v=>S.s=+v,ce:()=>S.ce=!S.ce,b:v=>{S.b=+v;S.d=next(S.b).d;S.h=null},d:v=>{S.d=+v;S.h=null},h:v=>{S.h=v;S.e='';if(!S.n)setTimeout(()=>go('#dt'),60)},
+go(){if(!S.h){S.e='';setTimeout(()=>go('.dy'),0);return}if(!S.n.trim())S.e='Falta tu nombre.';else if(!/^(\+34)?[679]\d{8}$/.test(S.t.replace(/[\s.-]/g,'')))S.e='El móvil son 9 cifras.';else{S.e='';S.n=S.n.trim();if(!S.b)S.b=at(S.d,1,S.h)?2:1;S.ok=true;S.ed=false;S.sure=0;tell();setTimeout(()=>scrollTo(0,0),0);return}setTimeout(()=>go('#dt'),0)},
+ed(){S.ok=null;S.ed=true;S.sure=0;S.h=null;setTimeout(()=>go('.dy'),60)},del(){if(!S.sure){S.sure=1;return}S={...S,ok:null,ed:false,h:null,sure:0};tell();setTimeout(()=>scrollTo(0,0),0)}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const{a,v}=b.dataset;A[a](v);draw();document.querySelector(`[data-a="${a}"]${v!=null?`[data-v="${v}"]`:''}`)?.focus({preventScroll:true})});
+document.addEventListener('input',e=>{if(e.target.id==='n')S.n=e.target.value;if(e.target.id==='tel')S.t=e.target.value});
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();document.querySelector('[data-a=go]').click()}});
+draw();
+</script>
+</body>
+</html>
